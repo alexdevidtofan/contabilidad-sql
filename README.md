@@ -80,6 +80,13 @@ contabilidad-sql/
 
 Es un modelo simplificado: no incluye existencias, impuesto de sociedades ni retención en el alquiler, y las cotizaciones de la nómina son aproximadas.
 
+## Qué se practica
+
+- Relacionar tablas y poner reglas que impidan guardar datos incorrectos.
+- Filtrar antes de agrupar con `WHERE` y después con `HAVING`.
+- Dividir una consulta en pasos con `WITH` y acumular un saldo con `OVER`.
+- Comprobar los resultados con una idea contable: el debe y el haber tienen que sumar lo mismo.
+
 ## Próximos pasos
 
 - Añadir el balance de situación.
